@@ -16,7 +16,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-border-200 bg-white/95 backdrop-blur-xs">
       <Container>
-        <div className="flex h-18 items-center justify-between gap-4 sm:h-20">
+        <div className="flex h-18 items-center justify-between gap-3 sm:h-20 sm:gap-4">
           <Link
             to="/"
             className="group inline-flex flex-col py-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-500"
