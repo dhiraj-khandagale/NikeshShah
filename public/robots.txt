@@ -1,0 +1,7 @@
+# Private review configuration: prevent search engine crawling and indexing.
+# Before public launch, switch to `Allow: /` and update `allowIndexing: true` in src/config/site.config.ts.
+User-agent: *
+Disallow: /
+
+# Update Sitemap URL once official domain is confirmed and approved for public indexing:
+# Sitemap: https://canikeshshah.in/sitemap.xml
